@@ -1,0 +1,22 @@
+data/
+images/
+transcripts/
+results/
+.DS_Store
+__pycache__/
+.env*
+.venv/
+.gradio/
+*.local
+
+# Large data directories
+Bologna_FrammentiManoscritti_BustalX/
+Brescia_Manoscritti_ms.C_II.14/
+Cassino_Manoscritti_Cod.822/
+Immagini/
+MilanoBibliotecaNazionaleBraidenseAC._X.37/
+Modena_LettereAntiche.II.13/
+Modena_LettereAntiche.II.9/
+Modena_LettereAntiche_II.11/
+Pavia_Manoscritti_Aldini_Ms.Ald.473/
+Trascrizioni AI non revisionate/.claude\n.gemini
